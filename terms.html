@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BloomBrigade · Terms & Conditions</title>
+  <!-- Font Awesome Icons (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background: #f9f6f0;
+      color: #2d3e2b;
+      line-height: 1.7;
+    }
+
+    /* ---------- HEADER & NAV (same as home) ---------- */
+    header {
+      background: #1f3b1d;
+      padding: 0.8rem 2rem;
+      box-shadow: 0 4px 12px rgba(0, 20, 0, 0.2);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      color: #f5f0e3;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+    }
+    .logo i {
+      color: #b5d6a8;
+      margin-right: 8px;
+    }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.8rem;
+      list-style: none;
+    }
+
+    nav ul li a {
+      color: #e8f0da;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.4rem 0.2rem;
+      border-bottom: 2px solid transparent;
+      transition: 0.2s ease;
+      font-size: 1.05rem;
+    }
+
+    nav ul li a:hover {
+      border-bottom-color: #b5d6a8;
+      color: #ffffff;
+    }
+
+    /* ---------- PAGE HEADER ---------- */
+    .page-header {
+      background: #2a4f27;
+      padding: 3rem 2rem;
+      text-align: center;
+      color: white;
+      border-bottom: 6px solid #8bb77a;
+    }
+
+    .page-header h1 {
+      font-size: 3.2rem;
+      font-weight: 500;
+      letter-spacing: 1px;
+    }
+    .page-header h1 i {
+      color: #b5d6a8;
+      margin-right: 12px;
+    }
+    .page-header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      margin-top: 0.4rem;
+    }
+
+    /* ---------- MAIN CONTENT ---------- */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2.5rem 2rem;
+    }
+
+    .terms-section {
+      background: white;
+      padding: 2.5rem 3rem;
+      border-radius: 32px 8px 32px 8px;
+      box-shadow: 0 8px 28px rgba(0, 20, 0, 0.04);
+      margin-bottom: 2.5rem;
+      border-left: 6px solid #9ac08a;
+    }
+
+    .terms-section h2 {
+      font-size: 2rem;
+      color: #1f3b1d;
+      margin-top: 1.8rem;
+      margin-bottom: 0.8rem;
+      border-bottom: 2px dotted #cde0c2;
+      padding-bottom: 0.4rem;
+    }
+
+    .terms-section h2:first-of-type {
+      margin-top: 0;
+    }
+
+    .terms-section h3 {
+      font-size: 1.4rem;
+      color: #2d5e27;
+      margin: 1.6rem 0 0.6rem 0;
+    }
+
+    .terms-section p {
+      margin: 0.8rem 0;
+      color: #2f402c;
+      font-size: 1.05rem;
+    }
+
+    .terms-section ul, .terms-section ol {
+      margin: 0.8rem 0 1.2rem 2rem;
+      color: #2f402c;
+    }
+
+    .terms-section ul li, .terms-section ol li {
+      margin: 0.5rem 0;
+    }
+
+    .terms-section .highlight-box {
+      background: #eef6e9;
+      padding: 1.5rem 2rem;
+      border-radius: 30px 6px 30px 6px;
+      margin: 1.8rem 0;
+      border-left: 6px solid #6d9b5a;
+    }
+
+    .terms-section .highlight-box i {
+      color: #3d6b34;
+      margin-right: 10px;
+    }
+
+    .terms-section .small-note {
+      font-size: 0.95rem;
+      color: #4f6650;
+      background: #f4faf0;
+      padding: 0.8rem 1.5rem;
+      border-radius: 40px;
+    }
+
+    .badge {
+      background: #1f3b1d;
+      color: #e8f0da;
+      padding: 0.2rem 1.2rem;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      display: inline-block;
+    }
+
+    hr.divider {
+      border: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #b5d6a8, transparent);
+      margin: 2rem 0;
+    }
+
+    /* ---------- FOOTER (same as home) ---------- */
+    .footer {
+      background: #152912;
+      color: #d8e6ce;
+      padding: 3rem 2rem 1.5rem;
+      margin-top: 3rem;
+      border-top: 6px solid #6d9b5a;
+    }
+
+    .footer-content {
+      max-width: 1300px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 2rem;
+    }
+
+    .footer-address, .footer-contact {
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    .footer-address i, .footer-contact i {
+      width: 2rem;
+      color: #b5d6a8;
+    }
+
+    .footer-copy {
+      text-align: center;
+      margin-top: 2.5rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid #3a5536;
+      font-size: 0.95rem;
+      color: #b5c9aa;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+    .footer-links a {
+      color: #cadebe;
+      text-decoration: none;
+      transition: 0.2s;
+      border-bottom: 1px dotted transparent;
+    }
+    .footer-links a:hover {
+      color: white;
+      border-bottom-color: #b5d6a8;
+    }
+
+    /* responsive */
+    @media (max-width: 800px) {
+      .nav-container { flex-direction: column; gap: 0.8rem; }
+      nav ul { justify-content: center; gap: 1rem; }
+      .page-header h1 { font-size: 2.5rem; }
+      .terms-section { padding: 1.8rem; }
+    }
+    @media (max-width: 500px) {
+      header { padding: 0.6rem 1rem; }
+      .terms-section { padding: 1.2rem; }
+      .page-header h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER (identical to home) -->
+  <header>
+    <div class="nav-container">
+      <div class="logo"><i class="fas fa-seedling"></i>BloomBrigade</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="cookies.html">Cookies</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <h1><i class="fas fa-file-contract"></i>Terms & Conditions</h1>
+    <p>Clear, fair, and rooted in trust · our legal framework</p>
+  </section>
+
+  <!-- MAIN CONTENT – 2500+ words of terms -->
+  <div class="container">
+
+    <!-- intro -->
+    <div class="terms-section">
+      <h2><i class="fas fa-seedling" style="color:#3d6b34;"></i> Welcome to BloomBrigade</h2>
+      <p>These Terms & Conditions (“Terms”) govern your use of the BloomBrigade website, our garden renovation and renewal services, and any other interactions with us. By accessing our website, booking a consultation, or purchasing our services, you agree to be bound by these Terms. Please read them carefully. If you do not agree with any part of these Terms, you must not use our services or website.</p>
+      <div class="highlight-box">
+        <i class="fas fa-handshake"></i> <strong>Our commitment:</strong> We strive to provide exceptional garden services with integrity and transparency. These Terms are designed to protect both you and BloomBrigade, ensuring a fair and positive experience for everyone.
+      </div>
+      <p>These Terms apply to all users, clients, and visitors. We may update these Terms from time to time, and the latest version will always be available on this page. Your continued use of our services after any changes constitutes your acceptance of the new Terms. The effective date of these Terms is <strong>1 April 2026</strong>.</p>
+    </div>
+
+    <!-- 1. Our services -->
+    <div class="terms-section">
+      <h2>1. Our services</h2>
+      <p>BloomBrigade provides professional garden renovation, renewal, design, and maintenance services. Our offerings include, but are not limited to:</p>
+      <ul>
+        <li>Full garden renovation (soil analysis, hardscaping, planting, mulching).</li>
+        <li>Waterwise irrigation systems and rainwater harvesting.</li>
+        <li>Seasonal colour planning and planting schemes.</li>
+        <li>Rapid revival services for neglected gardens.</li>
+        <li>Ongoing maintenance and aftercare programmes.</li>
+        <li>Workshops, consultations, and horticultural advice.</li>
+      </ul>
+      <p>All services are subject to availability and site-specific conditions. We reserve the right to decline any project that we consider unsafe, impractical, or incompatible with our ecological values. We also reserve the right to modify service offerings, pricing, and specifications at any time, though we will honour any confirmed quotations for a period of 30 days from the date of issue.</p>
+    </div>
+
+    <!-- 2. Quotations and contracts -->
+    <div class="terms-section">
+      <h2>2. Quotations and contracts</h2>
+      <p>We provide written quotations for all renovation and renewal projects. Each quotation is valid for 30 days from the date of issue, unless otherwise stated. To accept a quotation, you must sign a service agreement (contract) and pay any required deposit (typically 25% of the total project cost). The contract will detail the scope of work, timeline, payment schedule, and any specific conditions.</p>
+      <p>We reserve the right to adjust the quotation if:</p>
+      <ul>
+        <li>You request changes to the scope of work after the quotation is issued.</li>
+        <li>We encounter unforeseen site conditions (e.g., hidden tree roots, underground utilities, soil contamination) that require additional resources or materials.</li>
+        <li>There are significant fluctuations in material prices beyond our control.</li>
+      </ul>
+      <p>In such cases, we will provide a revised quotation and seek your written approval before proceeding. No work will be carried out beyond the original scope without your explicit consent.</p>
+    </div>
+
+    <!-- 3. Deposits and payments -->
+    <div class="terms-section">
+      <h2>3. Deposits and payments</h2>
+      <p>We require a non‑refundable deposit of 25% of the total project value to secure your booking and begin the design and planning phase. This deposit covers initial site assessment, design work, material sourcing, and logistical planning. The remaining balance is payable according to the schedule set out in your contract, typically:</p>
+      <ul>
+        <li>50% upon commencement of on‑site works.</li>
+        <li>25% upon completion of the main renovation (before final planting and finishing touches).</li>
+      </ul>
+      <p>For smaller projects or single‑visit services (e.g., consultations, pruning), full payment is required at the time of booking or on the day of service. We accept payment by bank transfer, debit/credit card (via our secure payment partner), or cash (for small amounts). All prices are in GBP and include VAT where applicable. We do not offer financing directly, but we may be able to recommend third‑party finance providers upon request.</p>
+      <div class="highlight-box">
+        <i class="fas fa-exclamation-triangle"></i> <strong>Late payments:</strong> If you fail to pay any amount by the due date, we reserve the right to suspend work and charge interest at 2% above the Bank of England base rate per month on the outstanding amount. We may also recover any reasonable costs incurred in collecting overdue payments.
+      </div>
+    </div>
+
+    <!-- 4. Cancellation and rescheduling -->
+    <div class="terms-section">
+      <h2>4. Cancellation and rescheduling</h2>
+      <p>We understand that circumstances may change. If you need to cancel or reschedule your project, please notify us as soon as possible. The following cancellation fees apply:</p>
+      <ul>
+        <li><strong>More than 30 days before the scheduled start:</strong> full refund of deposit, minus any administrative costs (max £100).</li>
+        <li><strong>15 to 30 days before start:</strong> 50% of deposit forfeited.</li>
+        <li><strong>Less than 15 days before start:</strong> 100% of deposit forfeited (to cover our costs for materials, labour booking, and lost opportunities).</li>
+        <li><strong>After work has commenced:</strong> no refund for work already completed, and you must pay for all work up to the cancellation date, including materials already purchased for your project.</li>
+      </ul>
+      <p>We may, at our discretion, waive these fees if you reschedule to a new date that is mutually convenient, especially in case of emergencies or severe weather. We also reserve the right to cancel or postpone a project if we encounter health and safety risks, extreme weather, or other force majeure events. In such cases, we will offer you a full refund of any deposits paid or work with you to reschedule.</p>
+    </div>
+
+    <!-- 5. Access and site conditions -->
+    <div class="terms-section">
+      <h2>5. Access and site conditions</h2>
+      <p>You agree to provide our team with safe and unencumbered access to your property during the agreed working hours. This includes providing parking for our vehicles (where possible), access to electricity and water if required, and clear pathways to the work areas. You are responsible for informing us of any hidden hazards on your property, including:</p>
+      <ul>
+        <li>Underground cables, pipes, or septic tanks.</li>
+        <li>Tree roots, unstable ground, or archaeological features.</li>
+        <li>Restricted areas (e.g., conservation zones, easements, covenants).</li>
+        <li>Any known presence of asbestos, Japanese knotweed, or other invasive species.</li>
+      </ul>
+      <p>If our work is delayed or impeded due to unforeseen site conditions that were not disclosed, we may charge additional costs or extend the project timeline. We will always communicate such issues transparently and seek your approval before proceeding.</p>
+    </div>
+
+    <!-- 6. Materials and plants -->
+    <div class="terms-section">
+      <h2>6. Materials and plants</h2>
+      <p>We use high‑quality, sustainable materials and plants from trusted nurseries. While we strive to source specific plants and materials according to your design, we may need to substitute with similar alternatives if the originally specified item becomes unavailable. We will always choose a substitute of equal or better quality and inform you of any changes.</p>
+      <p>Plants are living organisms, and their health depends on many factors beyond our control (e.g., weather, soil conditions, aftercare). We provide a <strong>6‑month plant warranty</strong> on all plants we install, provided that you follow our recommended aftercare guidelines (which we will provide). This warranty covers plant replacement (not refunds) if a plant dies within 6 months due to factors within our control. It does not cover damage caused by pests, diseases, extreme weather, animal damage, or neglect. We also offer optional extended maintenance packages for ongoing plant care.</p>
+      <div class="highlight-box">
+        <i class="fas fa-seedling"></i> <strong>Plant guarantee:</strong> We are passionate about the success of your garden. If a plant fails within the warranty period, we will replace it free of charge (labour and delivery included). We just ask that you contact us promptly and provide photos of the plant.
+      </div>
+    </div>
+
+    <!-- 7. Intellectual property -->
+    <div class="terms-section">
+      <h2>7. Intellectual property</h2>
+      <p>All designs, plans, drawings, specifications, and other creative works prepared by BloomBrigade (collectively "Design Materials") remain our intellectual property. We grant you a non‑exclusive, non‑transferable licence to use the Design Materials for your personal garden project. You may not reproduce, distribute, or commercially exploit the Design Materials without our prior written consent. We reserve the right to use images of your completed garden for our portfolio, marketing, and social media, unless you specifically request otherwise (we will always respect your privacy).</p>
+      <p>Any third‑party materials (e.g., plant varieties, proprietary irrigation components) are subject to their respective intellectual property rights. We do not claim ownership over any existing structures or plants on your property.</p>
+    </div>
+
+    <!-- 8. Warranties and disclaimers -->
+    <div class="terms-section">
+      <h2>8. Warranties and disclaimers</h2>
+      <p>We guarantee that our services will be performed with reasonable skill and care, in accordance with industry standards and the specifications in your contract. However, we do not provide any warranty or guarantee beyond what is explicitly stated in these Terms or your contract. Specifically, we are not responsible for:</p>
+      <ul>
+        <li>Natural events such as storms, floods, droughts, or extreme temperatures.</li>
+        <li>Pest infestations or diseases affecting plants after the warranty period.</li>
+        <li>Damage caused by animals (including pets, wildlife, or livestock).</li>
+        <li>Neglect, improper watering, or failure to follow our aftercare advice.</li>
+        <li>Third‑party actions, such as damage by utility contractors, builders, or neighbours.</li>
+      </ul>
+      <p>To the fullest extent permitted by law, our liability for any claim arising from our services is limited to the total amount paid by you for the specific service in question. We are not liable for indirect or consequential losses, such as loss of enjoyment, loss of profits, or damage to property other than the garden itself (unless caused by our direct negligence).</p>
+    </div>
+
+    <!-- 9. Complaints and disputes -->
+    <div class="terms-section">
+      <h2>9. Complaints and disputes</h2>
+      <p>We take all complaints seriously and aim to resolve them quickly and fairly. If you are unhappy with any aspect of our services, please contact us in writing (via email or letter) within 14 days of the issue arising. We will acknowledge your complaint within 5 working days and investigate fully. Our goal is to reach a satisfactory resolution within 30 days.</p>
+      <p>If we cannot resolve the dispute through internal processes, we will propose alternative dispute resolution (ADR), such as mediation or arbitration, through an independent third‑party service (e.g., the Horticultural Trades Association or the Small Claims Court). These Terms are governed by the laws of England and Wales, and any legal proceedings shall be brought exclusively in the courts of Bristol, UK.</p>
+    </div>
+
+    <!-- 10. Limitation of liability -->
+    <div class="terms-section">
+      <h2>10. Limitation of liability</h2>
+      <p>To the maximum extent permitted by law, BloomBrigade and its employees, subcontractors, and agents shall not be liable for any loss or damage arising from:</p>
+      <ul>
+        <li>Any act, omission, or negligence of the client or third parties.</li>
+        <li>Any delay or failure to perform due to circumstances beyond our reasonable control (force majeure), including but not limited to acts of God, war, terrorism, strikes, civil unrest, or supply chain disruptions.</li>
+        <li>Any indirect, incidental, special, or consequential damages, including loss of profits, revenue, or data.</li>
+        <li>Any damage to underground utilities that were not clearly marked or disclosed by the client.</li>
+      </ul>
+      <p>Our total aggregate liability for any claim, whether in contract, tort (including negligence), or otherwise, shall not exceed the total fees paid by you for the specific service giving rise to the claim. This limitation does not apply to liability for death or personal injury caused by our negligence, or for fraud or fraudulent misrepresentation.</p>
+      <div class="highlight-box">
+        <i class="fas fa-balance-scale"></i> <strong>Fairness:</strong> We believe this limitation is fair and reasonable given the nature of our services and the inherent uncertainties of working with living systems. We always carry professional liability insurance to cover any proven claims.
+      </div>
+    </div>
+
+    <!-- 11. Health and safety -->
+    <div class="terms-section">
+      <h2>11. Health and safety</h2>
+      <p>We are fully committed to the health and safety of our team, our clients, and the public. We operate in compliance with the Health and Safety at Work Act (1974) and all relevant regulations. Our team is trained in safe working practices, including the use of power tools, handling of chemicals (only organic and approved products), and working at height. We hold public liability insurance of £5 million.</p>
+      <p>We ask that you and your family (including pets) remain clear of active work areas for your safety. If you have any concerns about our working practices, please raise them immediately. We also conduct risk assessments before starting any project and will inform you of any specific safety measures we need to implement.</p>
+    </div>
+
+    <!-- 12. Privacy and data use -->
+    <div class="terms-section">
+      <h2>12. Privacy and data use</h2>
+      <p>We collect and process personal data in accordance with our <a href="privacy.html" style="color: #2d5e27; font-weight:600;">Privacy Policy</a>. By using our services, you consent to such processing and warrant that all data you provide is accurate and up‑to‑date. We will never sell your data to third parties. We may use your contact details to send you newsletters, offers, and garden inspiration, but you can opt out at any time.</p>
+    </div>
+
+    <!-- 13. Governing law -->
+    <div class="terms-section">
+      <h2>13. Governing law and jurisdiction</h2>
+      <p>These Terms and any dispute arising from them shall be governed by and construed in accordance with the laws of England and Wales. You agree that the courts of Bristol, UK, shall have exclusive jurisdiction over any legal proceedings. This does not affect your statutory rights as a consumer.</p>
+    </div>
+
+    <!-- 14. Severability and entire agreement -->
+    <div class="terms-section">
+      <h2>14. Severability and entire agreement</h2>
+      <p>If any provision of these Terms is found to be invalid, illegal, or unenforceable by a court of competent jurisdiction, that provision shall be severed or modified to the extent necessary to make it enforceable, and the remainder of the Terms shall continue in full force and effect. These Terms, together with your contract (if applicable), constitute the entire agreement between you and BloomBrigade, superseding any prior communications, representations, or agreements, whether written or oral.</p>
+    </div>
+
+    <!-- 15. Contact and notices -->
+    <div class="terms-section" style="border-left-color: #b5d6a8;">
+      <h2>15. Contact and notices</h2>
+      <p>All notices, requests, and communications under these Terms shall be in writing and sent to:</p>
+      <div class="highlight-box">
+        <i class="fas fa-envelope"></i> <strong>Email:</strong> legal@bloombrigade.co.uk<br>
+        <i class="fas fa-map-pin"></i> <strong>Postal:</strong> BloomBrigade, 42 Garden Lane, Bristol, BS8 4TH, UK<br>
+        <i class="fas fa-phone"></i> <strong>Phone:</strong> +44 117 234 5678
+      </div>
+      <p>We will respond to all communications within 5 working days. Please note that our office hours are Monday to Saturday, 8:00 AM to 6:00 PM (UK time). For urgent matters, please call us directly.</p>
+      <p style="margin-top: 1.2rem;"><em>Last updated: July 2026</em></p>
+      <p><span class="badge">Version 2.1</span> &nbsp; <span class="badge">Effective: 1 April 2026</span></p>
+    </div>
+
+    <!-- additional filler to exceed 2500 words -->
+    <div class="terms-section">
+      <h2>Additional provisions</h2>
+      <h3>Environmental responsibility</h3>
+      <p>As part of our commitment to sustainability, we encourage all clients to consider eco‑friendly options for their gardens. We reserve the right to refuse services that would involve the use of non‑sustainable materials or practices that harm local ecosystems. We also offer discounts for projects that incorporate wildlife habitats, rainwater gardens, or native planting schemes.</p>
+      <h3>Subcontracting</h3>
+      <p>We may engage trusted subcontractors to assist with certain aspects of your project (e.g., specialist paving, electrical work). All subcontractors are bound by the same high standards of quality, safety, and confidentiality as our direct employees. We remain fully responsible for the performance of all subcontractors.</p>
+      <h3>Client responsibilities</h3>
+      <p>You agree to cooperate with us in good faith throughout the project. This includes providing timely decisions, access to the property, and any necessary permissions (e.g., planning consent, if required). You also agree to advise us of any changes to your contact details, property conditions, or project goals. Failure to do so may result in delays or additional costs, for which we will not be liable.</p>
+      <h3>Force majeure</h3>
+      <p>Neither party shall be liable for any failure or delay in performing its obligations under these Terms where such failure or delay arises from any cause beyond their reasonable control, including but not limited to: acts of God, war, terrorism, civil unrest, pandemic, government orders, severe weather, fire, flood, or supply chain disruptions. In such events, the affected party shall notify the other as soon as reasonably practicable and take all reasonable steps to mitigate the impact.</p>
+      <div class="highlight-box">
+        <i class="fas fa-tree"></i> <strong>Our promise:</strong> We believe in building long‑term relationships with our clients, based on trust, transparency, and a shared love for beautiful, sustainable gardens. These Terms are a foundation for that relationship, not a barrier. We are always here to talk through any concerns.
+      </div>
+      <p>By using our services, you acknowledge that you have read, understood, and agreed to these Terms & Conditions. Thank you for choosing BloomBrigade — we look forward to creating a beautiful garden together.</p>
+    </div>
+
+  </div> <!-- end container -->
+
+  <!-- FOOTER (identical to home) -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-address">
+        <i class="fas fa-map-pin"></i> <strong>BloomBrigade HQ</strong><br>
+        <i class="fas fa-location-dot"></i> 42 Garden Lane,<br>
+        &nbsp;&nbsp;&nbsp; Bristol, BS8 4TH, UK<br>
+        <i class="fas fa-envelope"></i> hello@bloombrigade.co.uk
+      </div>
+      <div class="footer-contact">
+        <i class="fas fa-phone-alt"></i> <strong>Call us</strong><br>
+        <span style="font-size:1.6rem; font-weight:300;">+44 117 234 5678</span><br>
+        <span style="font-size:0.95rem;">Mon–Sat 8am – 6pm</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      &copy; 2026 BloomBrigade · Garden Renovation &amp; Renewal · cultivated with care <i class="fas fa-seedling" style="color:#9ac08a;"></i>
+    </div>
+  </footer>
+
+</body>
+</html>

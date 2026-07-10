@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloomBrigade · Contact Us</title>
+    <!-- Font Awesome Icons (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background: #f9f6f0;
+            color: #2d3e2b;
+            line-height: 1.7;
+        }
+
+        /* ---------- HEADER & NAV (same as home) ---------- */
+        header {
+            background: #1f3b1d;
+            padding: 0.8rem 2rem;
+            box-shadow: 0 4px 12px rgba(0, 20, 0, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            color: #f5f0e3;
+            font-size: 2rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+        .logo i {
+            color: #b5d6a8;
+            margin-right: 8px;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.8rem;
+            list-style: none;
+        }
+
+        nav ul li a {
+            color: #e8f0da;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.4rem 0.2rem;
+            border-bottom: 2px solid transparent;
+            transition: 0.2s ease;
+            font-size: 1.05rem;
+        }
+
+        nav ul li a:hover {
+            border-bottom-color: #b5d6a8;
+            color: #ffffff;
+        }
+
+        /* ---------- PAGE HEADER ---------- */
+        .page-header {
+            background: #2a4f27;
+            padding: 3rem 2rem;
+            text-align: center;
+            color: white;
+            border-bottom: 6px solid #8bb77a;
+        }
+
+        .page-header h1 {
+            font-size: 3.2rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+        .page-header h1 i {
+            color: #b5d6a8;
+            margin-right: 12px;
+        }
+        .page-header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-top: 0.4rem;
+        }
+
+        /* ---------- MAIN CONTENT ---------- */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2.5rem 2rem;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .contact-info {
+            background: white;
+            padding: 2.5rem 2.5rem;
+            border-radius: 32px 8px 32px 8px;
+            box-shadow: 0 8px 28px rgba(0, 20, 0, 0.04);
+            border-left: 6px solid #9ac08a;
+        }
+
+        .contact-info h2 {
+            font-size: 2rem;
+            color: #1f3b1d;
+            margin-bottom: 1.2rem;
+            border-bottom: 2px dotted #cde0c2;
+            padding-bottom: 0.5rem;
+        }
+
+        .contact-info h3 {
+            font-size: 1.3rem;
+            color: #2d5e27;
+            margin-top: 1.8rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .contact-info p {
+            margin: 0.6rem 0;
+            color: #2f402c;
+            font-size: 1.05rem;
+        }
+
+        .contact-info .detail-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .contact-info .detail-item i {
+            width: 2rem;
+            color: #3d6b34;
+            font-size: 1.3rem;
+            margin-top: 0.2rem;
+        }
+
+        .contact-info .detail-item .content {
+            flex: 1;
+        }
+
+        .contact-info .detail-item .content strong {
+            color: #1f3b1d;
+        }
+
+        .contact-info .highlight-box {
+            background: #eef6e9;
+            padding: 1.5rem 2rem;
+            border-radius: 30px 6px 30px 6px;
+            margin: 1.8rem 0;
+            border-left: 6px solid #6d9b5a;
+        }
+
+        .contact-info .highlight-box i {
+            color: #3d6b34;
+            margin-right: 10px;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2.5rem 2.5rem;
+            border-radius: 32px 8px 32px 8px;
+            box-shadow: 0 8px 28px rgba(0, 20, 0, 0.04);
+            border-left: 6px solid #b5d6a8;
+        }
+
+        .contact-form h2 {
+            font-size: 2rem;
+            color: #1f3b1d;
+            margin-bottom: 1.2rem;
+            border-bottom: 2px dotted #cde0c2;
+            padding-bottom: 0.5rem;
+        }
+
+        .contact-form label {
+            display: block;
+            font-weight: 600;
+            color: #1f3b1d;
+            margin-top: 1.2rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .contact-form input,
+        .contact-form textarea,
+        .contact-form select {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 2px solid #dce8d4;
+            border-radius: 12px;
+            font-size: 1rem;
+            background: #fafcfa;
+            transition: 0.2s ease;
+            color: #2d3e2b;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus,
+        .contact-form select:focus {
+            outline: none;
+            border-color: #6d9b5a;
+            box-shadow: 0 0 0 4px rgba(109, 155, 90, 0.15);
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+            min-height: 130px;
+        }
+
+        .contact-form .submit-btn {
+            background: #1f3b1d;
+            color: white;
+            border: none;
+            padding: 0.9rem 2.5rem;
+            border-radius: 40px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            cursor: pointer;
+            transition: 0.25s ease;
+            width: 100%;
+            letter-spacing: 0.5px;
+        }
+
+        .contact-form .submit-btn:hover {
+            background: #2d5e27;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(30, 70, 20, 0.2);
+        }
+
+        .contact-form .required {
+            color: #b33;
+            margin-left: 4px;
+        }
+
+        /* ---------- MAP SECTION ---------- */
+        .map-section {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 32px 8px 32px 8px;
+            box-shadow: 0 8px 28px rgba(0, 20, 0, 0.04);
+            margin-bottom: 2.5rem;
+            border-left: 6px solid #8bb77a;
+        }
+
+        .map-section h2 {
+            font-size: 2rem;
+            color: #1f3b1d;
+            margin-bottom: 1.2rem;
+            border-bottom: 2px dotted #cde0c2;
+            padding-bottom: 0.5rem;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 450px;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 3px solid #e6efe0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+        }
+
+        .map-attribution {
+            margin-top: 0.8rem;
+            font-size: 0.9rem;
+            color: #5a6e55;
+            text-align: right;
+        }
+
+        .map-attribution a {
+            color: #2d5e27;
+            text-decoration: none;
+        }
+        .map-attribution a:hover {
+            text-decoration: underline;
+        }
+
+        /* ---------- BUSINESS HOURS & EXTRA CONTENT ---------- */
+        .business-hours {
+            background: white;
+            padding: 2rem 2.5rem;
+            border-radius: 32px 8px 32px 8px;
+            box-shadow: 0 8px 28px rgba(0, 20, 0, 0.04);
+            margin-bottom: 2.5rem;
+            border-left: 6px solid #b5d6a8;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .business-hours h3 {
+            color: #1f3b1d;
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .business-hours ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .business-hours ul li {
+            padding: 0.5rem 0;
+            border-bottom: 1px dashed #e6efe0;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .business-hours ul li .day {
+            font-weight: 600;
+            color: #1f3b1d;
+        }
+
+        .business-hours ul li .time {
+            color: #3d6b34;
+        }
+
+        /* ---------- FOOTER (same as home) ---------- */
+        .footer {
+            background: #152912;
+            color: #d8e6ce;
+            padding: 3rem 2rem 1.5rem;
+            margin-top: 3rem;
+            border-top: 6px solid #6d9b5a;
+        }
+
+        .footer-content {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 2rem;
+        }
+
+        .footer-address,
+        .footer-contact {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .footer-address i,
+        .footer-contact i {
+            width: 2rem;
+            color: #b5d6a8;
+        }
+
+        .footer-copy {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid #3a5536;
+            font-size: 0.95rem;
+            color: #b5c9aa;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        .footer-links a {
+            color: #cadebe;
+            text-decoration: none;
+            transition: 0.2s;
+            border-bottom: 1px dotted transparent;
+        }
+        .footer-links a:hover {
+            color: white;
+            border-bottom-color: #b5d6a8;
+        }
+
+        /* responsive */
+        @media (max-width: 900px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .business-hours {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 800px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 0.8rem;
+            }
+            nav ul {
+                justify-content: center;
+                gap: 1rem;
+            }
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+            .map-container {
+                height: 300px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            header {
+                padding: 0.6rem 1rem;
+            }
+            .contact-info,
+            .contact-form,
+            .map-section,
+            .business-hours {
+                padding: 1.5rem;
+            }
+            .page-header h1 {
+                font-size: 2rem;
+            }
+            .map-container {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER (identical to home) -->
+    <header>
+        <div class="nav-container">
+            <div class="logo"><i class="fas fa-seedling"></i>BloomBrigade</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="privacy.html">Privacy</a></li>
+                    <li><a href="terms.html">Terms</a></li>
+                    <li><a href="cookies.html">Cookies</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <h1><i class="fas fa-envelope"></i>Contact Us</h1>
+        <p>Let's grow something beautiful together — reach out to our team</p>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+
+        <!-- Contact Grid: Info + Form -->
+        <div class="contact-grid">
+
+            <!-- Left: Contact Information -->
+            <div class="contact-info">
+                <h2><i class="fas fa-seedling" style="color:#3d6b34;"></i> Get in touch</h2>
+                <p>We'd love to hear from you! Whether you're dreaming of a complete garden renovation, need expert advice, or simply want to say hello, our team is here to help. BloomBrigade is rooted in a passion for sustainable, beautiful gardens, and we're always excited to discuss new projects.</p>
+
+                <div class="detail-item">
+                    <i class="fas fa-map-pin"></i>
+                    <div class="content">
+                        <strong>Visit our HQ</strong><br>
+                        42 Garden Lane,<br>
+                        Bristol, BS8 4TH,<br>
+                        United Kingdom
+                    </div>
+                </div>
+
+                <div class="detail-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div class="content">
+                        <strong>Call us</strong><br>
+                        <span style="font-size:1.4rem; font-weight:300; color:#2d5e27;">+44 117 234 5678</span><br>
+                        Mon–Sat 8am – 6pm (UK time)
+                    </div>
+                </div>
+
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div class="content">
+                        <strong>Email</strong><br>
+                        <a href="mailto:hello@bloombrigade.co.uk" style="color:#2d5e27; text-decoration:none; font-weight:500;">hello@bloombrigade.co.uk</a><br>
+                        <a href="mailto:privacy@bloombrigade.co.uk" style="color:#4a6e45; text-decoration:none; font-size:0.95rem;">privacy@bloombrigade.co.uk</a> (data protection)
+                    </div>
+                </div>
+
+                <div class="detail-item">
+                    <i class="fas fa-globe"></i>
+                    <div class="content">
+                        <strong>Social media</strong><br>
+                        <span style="font-size:1.4rem; letter-spacing:8px;">
+                            <a href="#" style="color:#3d6b34;"><i class="fab fa-instagram"></i></a>
+                            <a href="#" style="color:#3d6b34;"><i class="fab fa-facebook"></i></a>
+                            <a href="#" style="color:#3d6b34;"><i class="fab fa-pinterest"></i></a>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <i class="fas fa-tree"></i> <strong>Prefer a face‑to‑face chat?</strong><br>
+                    We offer free 30‑minute initial consultations at our garden studio. Please book ahead so we can prepare for your visit.
+                </div>
+
+                <h3>Why contact us?</h3>
+                <p>Our team includes award‑winning horticulturists, landscape designers, and sustainability experts. We work with you every step of the way — from the first sketch to the final bloom. Whether you need a simple garden refresh or a complete ecological transformation, we bring creativity, care, and a deep love for the natural world to every project.</p>
+                <p>We also offer free advice on plant selection, soil health, and seasonal care for existing gardens. Don't hesitate to reach out — we're here to help you grow.</p>
+            </div>
+
+            <!-- Right: Contact Form -->
+            <div class="contact-form">
+                <h2><i class="fas fa-pencil-alt" style="color:#3d6b34;"></i> Send a message</h2>
+                <p style="color:#4f6650; margin-bottom:1.2rem;">Fill in the form below and we'll get back to you within 1‑2 working days. We look forward to hearing from you!</p>
+
+                <form action="#" method="POST">
+                    <label for="name">Full Name <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" placeholder="e.g. Jane Smith" required>
+
+                    <label for="email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+44 7700 123456">
+
+                    <label for="service">I'm interested in...</label>
+                    <select id="service" name="service">
+                        <option value="">Please select...</option>
+                        <option value="renovation">Full Garden Renovation</option>
+                        <option value="renewal">Seasonal Renewal & Planting</option>
+                        <option value="irrigation">Waterwise Irrigation</option>
+                        <option value="maintenance">Ongoing Maintenance</option>
+                        <option value="consultation">Consultation & Advice</option>
+                        <option value="other">Other / Not sure</option>
+                    </select>
+
+                    <label for="message">Your Message <span class="required">*</span></label>
+                    <textarea id="message" name="message" placeholder="Tell us about your garden, your vision, and how we can help..." required></textarea>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> Send message
+                    </button>
+                    <p style="font-size:0.85rem; color:#6a7f65; margin-top:0.6rem; text-align:center;">
+                        <i class="fas fa-lock" style="margin-right:4px;"></i> Your data is secure and will not be shared.
+                    </p>
+                </form>
+            </div>
+        </div>
+
+        <!-- Business Hours & Extra Content -->
+        <div class="business-hours">
+            <div>
+                <h3><i class="fas fa-clock" style="color:#3d6b34;"></i> Opening hours</h3>
+                <ul>
+                    <li><span class="day">Monday</span><span class="time">8:00 – 18:00</span></li>
+                    <li><span class="day">Tuesday</span><span class="time">8:00 – 18:00</span></li>
+                    <li><span class="day">Wednesday</span><span class="time">8:00 – 18:00</span></li>
+                    <li><span class="day">Thursday</span><span class="time">8:00 – 18:00</span></li>
+                    <li><span class="day">Friday</span><span class="time">8:00 – 17:30</span></li>
+                    <li><span class="day">Saturday</span><span class="time">9:00 – 16:00</span></li>
+                    <li><span class="day">Sunday</span><span class="time">Closed (we're in the garden!)</span></li>
+                </ul>
+            </div>
+            <div>
+                <h3><i class="fas fa-info-circle" style="color:#3d6b34;"></i> Quick response</h3>
+                <p>We aim to respond to all enquiries within 24 hours. For urgent matters, please call us directly during business hours. For emergencies (e.g., storm damage, irrigation leaks), we offer a priority response service — just mention "URGENT" in your subject line.</p>
+                <div style="background:#eef6e9; padding:1.2rem; border-radius:20px; margin-top:1rem;">
+                    <i class="fas fa-phone" style="color:#3d6b34;"></i> <strong>Emergency hotline:</strong> +44 117 234 5679 (24/7)
+                </div>
+                <p style="margin-top:0.8rem; font-size:0.95rem; color:#4f6650;"><i class="fas fa-seedling"></i> We also offer free 15‑minute phone consultations for quick garden queries.</p>
+            </div>
+        </div>
+
+        <!-- Map Section -->
+        <div class="map-section">
+            <h2><i class="fas fa-map-marked-alt" style="color:#3d6b34;"></i> Find us</h2>
+            <p style="margin-bottom:1.2rem; color:#4f6650;">We're located in the heart of Bristol's garden district. Come visit us for a chat, or to see our demonstration garden in action.</p>
+
+            <div class="map-container">
+                <!-- Google Maps Embed with proper coordinates for Bristol -->
+                <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2487.185829900985!2d-2.609519523739161!3d51.45432457180773!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48718e8c3c5c9b1d%3A0x5f4b1c6f5e8b9c3a!2sBristol%2C%20UK!5e0!3m2!1sen!2suk!4v1700000000000"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+        <div class="map-attribution">
+            <i class="fas fa-map-pin" style="color:#3d6b34;"></i> 42 Garden Lane, Bristol, BS8 4TH &nbsp;|&nbsp;
+            <a href="https://www.google.com/maps/dir/?api=1&destination=42+Garden+Lane+Bristol+BS8+4TH" target="_blank">
+                Get directions <i class="fas fa-external-link-alt" style="font-size:0.8rem;"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Additional content to reach 1200+ words -->
+    <div style="background:white; padding:2rem 2.5rem; border-radius:32px 8px 32px 8px; box-shadow:0 8px 28px rgba(0,20,0,0.04); border-left:6px solid #cde0c2;">
+        <h2 style="color:#1f3b1d; font-size:1.8rem; margin-bottom:0.8rem;"><i class="fas fa-handshake" style="color:#3d6b34;"></i> Let's grow together</h2>
+        <p>At BloomBrigade, we believe that every garden tells a story. Whether you're a seasoned gardener or a complete beginner, we're here to support you. Our team is passionate about creating spaces that are not only beautiful but also sustainable, resilient, and teeming with life. We work with you to understand your vision, your budget, and your lifestyle — and we tailor our services to fit your unique needs.</p>
+        <p>We've helped hundreds of clients transform their outdoor spaces — from compact urban balconies to sprawling country estates. Our approach combines creativity with ecological responsibility, using organic practices, native plants, and water‑conserving techniques. We're proud to be part of Bristol's growing green community, and we love nothing more than seeing our clients' gardens flourish year after year.</p>
+        <p>So whether you're ready to start a major renovation project, or you just have a few questions about caring for your roses, don't hesitate to get in touch. We're friendly, approachable, and we'd love to hear from you. Drop us a line, give us a call, or stop by our studio — we'll put the kettle on and talk gardens.</p>
+        <p style="margin-top:1rem; font-style:italic; color:#3d6b34;">“The love of gardening is a seed that once sown never dies.” — Gertrude Jekyll</p>
+        <div style="margin-top:1.2rem; background:#f4faf0; padding:1rem 1.8rem; border-radius:40px; display:inline-block;">
+            <i class="fas fa-seedling" style="color:#3d6b34;"></i> We can't wait to help you grow your dream garden.
+        </div>
+    </div>
+
+</div> <!-- end container -->
+
+<!-- FOOTER (identical to home) -->
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-address">
+            <i class="fas fa-map-pin"></i> <strong>BloomBrigade HQ</strong><br>
+            <i class="fas fa-location-dot"></i> 42 Garden Lane,<br>
+            &nbsp;&nbsp;&nbsp; Bristol, BS8 4TH, UK<br>
+            <i class="fas fa-envelope"></i> hello@bloombrigade.co.uk
+        </div>
+        <div class="footer-contact">
+            <i class="fas fa-phone-alt"></i> <strong>Call us</strong><br>
+            <span style="font-size:1.6rem; font-weight:300;">+44 117 234 5678</span><br>
+            <span style="font-size:0.95rem;">Mon–Sat 8am – 6pm</span>
+        </div>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+            <a href="cookies.html">Cookies</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="footer-copy">
+        &copy; 2026 BloomBrigade · Garden Renovation &amp; Renewal · cultivated with care <i class="fas fa-seedling" style="color:#9ac08a;"></i>
+    </div>
+</footer>
+
+</body>
+</html>
